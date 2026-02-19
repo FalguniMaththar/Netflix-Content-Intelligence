@@ -51,10 +51,14 @@ Target:
 
 Accuracy: 99.74%
 
+
 Confusion Matrix:
 
+
 [[1070    3]
+
  [   1  482]]
+ 
 
 
 ⸻
