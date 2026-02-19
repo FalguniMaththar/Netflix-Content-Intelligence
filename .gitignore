@@ -1,0 +1,4 @@
+.DS_Store
+.venv/
+data/netflix_dataset_cleaned.csv
+.DS_Store
